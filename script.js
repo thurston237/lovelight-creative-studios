@@ -80,3 +80,41 @@ if (bookingForm) {
       "Your enquiry has been prepared in WhatsApp. Please press Send in WhatsApp to submit it. Your booking is not confirmed until Lovelight responds.";
   });
 }
+
+// FILM / MOTION VIDEO ENQUIRY FORM
+const filmForm = document.getElementById("film-form");
+const filmFeedback = document.getElementById("film-form-feedback");
+
+if (filmForm) {
+  filmForm.addEventListener("submit", event => {
+    event.preventDefault();
+
+    if (!filmForm.reportValidity()) return;
+
+    const data = new FormData(filmForm);
+
+    const lines = [
+      "Hello Lovelight Creative Studios!",
+      "I would like to request a video production quote.",
+      "",
+      `Name: ${data.get("name")}`,
+      `Email: ${data.get("email")}`,
+      `Phone: ${data.get("phone")}`,
+      `Project type: ${data.get("project")}`,
+      `Preferred filming date: ${data.get("date") || "Flexible / to be discussed"}`,
+      `Project location: ${data.get("location") || "To be discussed"}`,
+      `Estimated video length: ${data.get("length") || "Not sure yet"}`,
+      `Project details: ${data.get("details") || "To be discussed"}`,
+      "",
+      "Please contact me to discuss availability and pricing."
+    ];
+
+    const url =
+      `https://wa.me/${LOVELIGHT_WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`;
+
+    window.open(url, "_blank", "noopener,noreferrer");
+
+    filmFeedback.textContent =
+      "Your video enquiry has been prepared in WhatsApp. Please press Send to submit it. Lovelight will contact you to discuss the project and pricing.";
+  });
+}
