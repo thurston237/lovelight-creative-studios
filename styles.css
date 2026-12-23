@@ -574,3 +574,11 @@ img{display:block;max-width:100%}
     max-width:440px;
   }
 }
+
+
+/* FINAL HERO CROP — LOWER THE FOUNDERS IN THE FRAME */
+@media(min-width:1101px){
+  .founders-hero .hero-bg{
+    background-position:14vw 24%;
+  }
+}
