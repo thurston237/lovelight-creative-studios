@@ -551,3 +551,26 @@ img{display:block;max-width:100%}
     line-height:1.7;
   }
 }
+
+
+/* DESKTOP HERO COMPOSITION — KEEP FOUNDERS CLEAR OF THE COPY */
+@media(min-width:1101px){
+  .founders-hero .hero-bg{
+    background-size:120% auto;
+    background-position:14vw 42%;
+  }
+  .founders-hero .hero-copy{
+    width:36vw;
+    max-width:520px;
+    margin-left:4.2vw;
+  }
+  .founders-hero h1{
+    max-width:500px;
+    font-size:clamp(58px,5.8vw,82px);
+    line-height:.98;
+    letter-spacing:-.065em;
+  }
+  .founders-hero .intro-copy{
+    max-width:440px;
+  }
+}
