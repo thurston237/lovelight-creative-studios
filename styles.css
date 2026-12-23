@@ -369,3 +369,37 @@ img{display:block;max-width:100%}
  .founders-copy-grid h3{font-size:22px}
  .mandate-block{margin-top:50px}
 }
+
+
+/* FOUNDERS HERO — DESKTOP ART DIRECTION + SILVER BRAND GLOW */
+.brand img{
+  filter:drop-shadow(0 0 5px rgba(235,239,244,.9))
+         drop-shadow(0 0 13px rgba(220,226,234,.48))
+         drop-shadow(0 0 25px rgba(220,226,234,.22));
+}
+.founders-hero .hero-bg{
+  background-position:center 42%;
+}
+.founders-hero .hero-copy{
+  margin-left:4vw;
+  width:min(590px,43vw);
+  max-width:590px;
+  margin-top:-8px;
+}
+.founders-hero h1{
+  font-size:clamp(58px,6.4vw,88px);
+  max-width:620px;
+  margin:22px 0 20px;
+}
+.founders-hero .intro-copy{
+  max-width:490px;
+}
+.founder-cta{
+  box-shadow:0 0 12px rgba(238,241,245,.75),
+             0 0 28px rgba(224,230,238,.42),
+             0 0 55px rgba(224,230,238,.2);
+}
+@media(max-width:850px){
+  .founders-hero .hero-copy{width:86%;margin-left:7vw}
+  .founders-hero h1{font-size:clamp(52px,11vw,76px)}
+}
