@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 416 390" role="img" aria-labelledby="title">
 <title id="title">Lovelight Creative Studios logo</title>
 <circle cx="208" cy="195" r="191" fill="#fff" stroke="#111" stroke-width="1.5"/>
-<circle cx="208" cy="195" r="180" fill="#E7E6E9"/>
+<circle cx="208" cy="195" r="180" fill="#000"/>
 <path fill="#fff" d="M118 50 151 76 153 293 341 293 322 326 118 326Z"/>
 <path fill="#fff" d="M165 50 192 72 193 247 341 247 322 276 165 276Z"/>
 </svg>
