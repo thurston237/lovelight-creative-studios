@@ -584,3 +584,17 @@ img{display:block;max-width:100%}
     background-position:14vw 8%;
   }
 }
+
+/* MOBILE FOUNDERS HERO — SHOW THE FULL PHOTO WITHOUT CROPPING EITHER FOUNDER */
+@media(max-width:700px){
+  .founders-hero .hero-bg{
+    background-size:100% auto !important;
+    background-position:center top !important;
+    background-repeat:no-repeat !important;
+    background-color:#08090a;
+  }
+  .founders-hero .hero-overlay{
+    background:
+      linear-gradient(0deg,rgba(0,0,0,.94) 0%,rgba(0,0,0,.45) 42%,rgba(0,0,0,.08) 100%);
+  }
+}
