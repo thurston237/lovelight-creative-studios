@@ -1047,3 +1047,39 @@ img{display:block;max-width:100%}
     overflow-wrap: break-word;
   }
 }
+
+
+/* BE. CREATIVE. — KEEP THE COMPLETE WORDMARK ON ONE MOBILE LINE */
+@media (max-width: 700px) {
+  body main .fashion-title {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  body main .fashion-title h2 {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    white-space: nowrap !important;
+    overflow: visible !important;
+    overflow-wrap: normal !important;
+    word-break: keep-all !important;
+    font-size: clamp(32px, 8.6vw, 58px) !important;
+    line-height: 1 !important;
+    letter-spacing: -.075em !important;
+    margin: 18px 0 20px !important;
+  }
+
+  body main .fashion-title h2 br {
+    display: none !important;
+  }
+
+  body main .fashion-title h2 span {
+    display: inline-block !important;
+    font-size: .2em !important;
+    vertical-align: top !important;
+    margin-left: .12em;
+    letter-spacing: 0 !important;
+  }
+}
