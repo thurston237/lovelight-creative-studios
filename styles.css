@@ -794,3 +794,256 @@ img{display:block;max-width:100%}
     flex-wrap: wrap;
   }
 }
+
+
+/* MOBILE LAYOUT REPAIR — BE. CREATIVE. + PHOTOGRAPHY HERO */
+@media (max-width: 700px) {
+  /* Prevent oversized display text and long labels from widening the page. */
+  html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+  img {
+    max-width: 100%;
+  }
+
+  /* BE. CREATIVE. campaign: keep the title, tagline and label inside the image. */
+  body main .fashion {
+    padding: 0 4vw 42px !important;
+  }
+  body main .fashion-bar {
+    min-height: 82px;
+    height: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 0;
+    font-size: 8px;
+    line-height: 1.45;
+    letter-spacing: .1em;
+  }
+  body main .fashion-bar span:last-child {
+    text-align: right;
+  }
+  body main .fashion-hero {
+    height: auto !important;
+    min-height: 0 !important;
+    display: flex !important;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: stretch;
+    padding: 150px 6vw 34px;
+    overflow: hidden;
+    background: #17191b;
+  }
+  body main .fashion-hero > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+  }
+  body main .fashion-hero:after {
+    background: linear-gradient(0deg, rgba(0,0,0,.88) 0%, rgba(0,0,0,.42) 58%, rgba(0,0,0,.18) 100%);
+  }
+  body main .fashion-title {
+    position: relative !important;
+    z-index: 2;
+    inset: auto !important;
+    transform: none !important;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    color: #fff;
+  }
+  body main .fashion-title small {
+    display: block;
+    font-size: 8px;
+    line-height: 1.5;
+    letter-spacing: .14em;
+  }
+  body main .fashion-title h2 {
+    width: 100%;
+    max-width: 100%;
+    margin: 18px 0 16px;
+    font-size: clamp(58px, 14vw, 88px) !important;
+    line-height: .84 !important;
+    letter-spacing: -.085em !important;
+    overflow-wrap: anywhere;
+  }
+  body main .fashion-title h2 span {
+    font-size: 14px;
+  }
+  body main .fashion-title p {
+    max-width: 100%;
+    margin: 0 0 18px;
+    font-size: clamp(17px, 5vw, 22px);
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+  }
+  body main .fashion-title label {
+    display: inline-block;
+    max-width: 100%;
+    margin-top: 4px;
+    padding: 10px 12px;
+    font-size: 8px;
+    line-height: 1.5;
+    letter-spacing: .12em;
+    white-space: normal;
+  }
+  body main .fashion-side {
+    display: none !important;
+  }
+  body main .fashion-intro {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 26px 2vw 30px;
+  }
+  body main .fashion-intro p {
+    max-width: 100%;
+    margin: 0;
+    font-size: 17px;
+    line-height: 1.55;
+  }
+  body main .fashion-intro span {
+    font-size: 8px;
+    line-height: 1.5;
+  }
+  body main .lookbook {
+    padding: 24px 4vw;
+  }
+  body main .lookbook-head {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 9px;
+    line-height: 1.5;
+    font-size: 8px;
+  }
+  body main .lookbook-head h3 {
+    font-size: 25px;
+  }
+  body main .lookbook-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin: 18px 0;
+  }
+  body main .lookbook-grid img {
+    display: block !important;
+    width: 100%;
+    height: 210px;
+    min-width: 0;
+    object-fit: cover;
+  }
+  body main .lookbook-grid img:last-child {
+    display: none !important;
+  }
+  body main .lookbook-foot {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    line-height: 1.5;
+  }
+
+  /* Photography hero: separate the copy, actions and purpose label vertically. */
+  body main .photo-hero {
+    height: auto !important;
+    min-height: 0 !important;
+    display: flex !important;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+    padding: 105px 0 26px;
+    overflow: hidden;
+    background: #17191b;
+  }
+  body main .photo-hero > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+  }
+  body main .photo-hero-shade {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(0,0,0,.82), rgba(0,0,0,.42)),
+                linear-gradient(0deg, rgba(0,0,0,.72), transparent 65%);
+  }
+  body main .photo-hero-copy {
+    position: relative;
+    z-index: 2;
+    width: auto;
+    max-width: none;
+    margin: 0 6vw !important;
+  }
+  body main .photo-hero-copy .eyebrow {
+    font-size: 8px;
+    line-height: 1.6;
+    letter-spacing: .12em;
+  }
+  body main .photo-hero-copy h2 {
+    max-width: 100%;
+    margin: 18px 0 16px;
+    font-size: clamp(39px, 10.5vw, 52px) !important;
+    line-height: 1.02 !important;
+    letter-spacing: -.065em;
+    overflow-wrap: normal;
+  }
+  body main .photo-hero-copy h2 em {
+    display: inline;
+  }
+  body main .photo-hero-copy > p:not(.eyebrow) {
+    max-width: 100%;
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.65;
+  }
+  body main .photo-hero-copy .actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    margin-top: 22px;
+  }
+  body main .photo-hero-copy .actions .button {
+    max-width: 100%;
+    padding: 14px 16px;
+    font-size: 8px;
+  }
+  body main .photo-hero-copy .actions .plain-link {
+    font-size: 8px;
+    line-height: 1.5;
+  }
+  body main .photo-hero-tag {
+    position: relative !important;
+    z-index: 2;
+    inset: auto !important;
+    align-self: flex-start;
+    margin: 25px 6vw 0 !important;
+    padding: 10px 12px;
+    font-size: 8px;
+    line-height: 1.6;
+    letter-spacing: .12em;
+  }
+
+  /* Keep the next photography section's headings and columns within the viewport. */
+  body main .photo-intro-grid {
+    grid-template-columns: 1fr !important;
+    gap: 18px;
+    padding-top: 34px;
+  }
+  body main .photo-intro-grid h2 {
+    max-width: 100%;
+    font-size: clamp(37px, 10vw, 46px);
+    line-height: 1.05;
+  }
+  body main .photo-intro-grid p {
+    overflow-wrap: break-word;
+  }
+}
