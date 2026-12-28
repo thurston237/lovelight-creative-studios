@@ -1208,3 +1208,74 @@ body main .fashion-hero:hover > img {
     transition: none;
   }
 }
+
+
+/* MOBILE WIDTH SAFETY — prevent booking, film and contact content being cut off */
+@media (max-width: 700px) {
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip !important;
+  }
+  body, main, main > section, .section, .photo-booking, .booking-layout,
+  .booking-layout > div, .booking-form, .film-section, .film-enquiry,
+  .film-enquiry-copy, .film-form, .contact {
+    min-width: 0 !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+  main > section, .section {
+    width: 100%;
+  }
+  .booking-layout, .booking-form, .film-enquiry, .film-form {
+    width: 100%;
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  .booking-form > *, .film-form > * {
+    min-width: 0 !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+  .booking-form input, .booking-form select, .booking-form textarea,
+  .film-form input, .film-form select, .film-form textarea {
+    display: block;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+  .booking-form button, .film-form button,
+  .booking-direct .button, .contact .button {
+    display: inline-flex;
+    width: auto;
+    max-width: 100% !important;
+    white-space: normal;
+    box-sizing: border-box;
+  }
+  .photo-booking h2, .film-enquiry-copy h3, .contact h2,
+  .film-section h2, .photo-booking .kicker, .contact .kicker {
+    max-width: 100% !important;
+    min-width: 0 !important;
+    overflow-wrap: anywhere;
+    word-break: normal;
+  }
+  .photo-booking h2 {
+    font-size: clamp(42px, 11vw, 58px) !important;
+    line-height: .98;
+    letter-spacing: -.065em;
+  }
+  .contact h2 {
+    font-size: clamp(48px, 12vw, 68px) !important;
+    line-height: .98;
+    letter-spacing: -.065em;
+  }
+  .film-enquiry-copy h3 {
+    font-size: clamp(42px, 10.5vw, 55px) !important;
+    line-height: 1.02;
+  }
+  .booking-layout > div > p, .film-enquiry-copy > p,
+  .form-feedback, .film-form-feedback, .whatsapp-status {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+}
