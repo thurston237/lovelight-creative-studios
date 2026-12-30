@@ -1279,3 +1279,56 @@ body main .fashion-hero:hover > img {
     overflow-wrap: anywhere;
   }
 }
+
+/* MOBILE PORTFOLIO TYPOGRAPHY FIX — keep category and title in a clean stack */
+.work-item{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  justify-content:flex-end;
+  gap:10px;
+  padding:22px;
+}
+.work-item img,
+.work-item:after{
+  position:absolute;
+  inset:0;
+}
+.work-item span,
+.work-item b{
+  position:relative;
+  z-index:2;
+  left:auto;
+  bottom:auto;
+  right:auto;
+  display:block;
+  max-width:100%;
+}
+.work-item span{
+  line-height:1.4;
+  margin:0;
+}
+.work-item b{
+  font-size:clamp(16px,2vw,19px);
+  line-height:1.3;
+  letter-spacing:-.025em;
+  overflow-wrap:break-word;
+}
+@media(max-width:540px){
+  .work-item,
+  .work-item.tall{
+    height:320px;
+    padding:22px;
+    gap:9px;
+  }
+  .work-item span{
+    font-size:8px;
+    line-height:1.4;
+    letter-spacing:.14em;
+  }
+  .work-item b{
+    font-size:clamp(17px,5vw,20px);
+    line-height:1.28;
+    max-width:100%;
+  }
+}
